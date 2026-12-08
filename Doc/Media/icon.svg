@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <!-- IG: Potion Stacker Addon | Dasik Studio Vector Icon -->
+  <rect width="128" height="128" fill="#2A2C2E"/>
+  
+  <!-- Geometric Minecraft potion flask -->
+  <rect x="52" y="18" width="24" height="9" rx="1.5" fill="#A7AFB9"/>
+  <rect x="46" y="28" width="36" height="7" rx="1.5" fill="#FFFFFF"/>
+  <rect x="54" y="35" width="20" height="14" fill="#FFFFFF"/>
+  <!-- Bottle body -->
+  <path d="M40 49 L88 49 L98 62 L98 98 C98 103 94 107 89 107 L39 107 C34 107 30 103 30 98 L30 62 Z" fill="#FFFFFF"/>
+  <!-- Liquid cutout & stack indicator bars -->
+  <rect x="38" y="69" width="52" height="30" rx="2" fill="#2A2C2E"/>
+  <rect x="44" y="75" width="40" height="5" rx="1" fill="#FFFFFF"/>
+  <rect x="44" y="83" width="40" height="5" rx="1" fill="#A7AFB9"/>
+  <rect x="44" y="91" width="40" height="5" rx="1" fill="#FFFFFF"/>
+
+</svg>
