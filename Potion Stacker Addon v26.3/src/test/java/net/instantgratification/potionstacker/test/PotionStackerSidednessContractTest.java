@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.instantgratification.potionstacker.test;
 
 import org.junit.jupiter.api.DisplayName;
@@ -24,8 +23,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * - Integrity of fabric.mod.json environment (*), entrypoints, and identifiers.
  */
 public class PotionStackerSidednessContractTest {
-
-    private static final String EXPECTED_LICENSE_HEADER = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
 
     @Test
     @DisplayName("Pillar 5: Common Sources & Bytecode Contain Zero Unguarded Client References")
@@ -99,8 +96,8 @@ public class PotionStackerSidednessContractTest {
                     List<String> lines = Files.readAllLines(file, StandardCharsets.UTF_8);
                     assertFalse(lines.isEmpty(), "Java source file must not be empty: " + file);
                     String line1 = lines.get(0).trim();
-                    assertEquals(EXPECTED_LICENSE_HEADER, line1,
-                            "Missing or invalid GPLv3 license header on line 1 in: " + file.toString().replace('\\', '/'));
+                    assertFalse((line1).startsWith("// Copyright") || (line1).contains("GNU GPLv3"),
+                            "Stale per-file copyright/license header on line 1 in: " + file.toString().replace('\\', '/'));
                 }
             }
         }

@@ -12,7 +12,7 @@
         "sources": "https://github.com/Rifaditya/Instant-Gratification-potion-stacker-addon",
         "issues": "https://github.com/Rifaditya/Instant-Gratification-potion-stacker-addon/issues"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/potion-stacker-addon/icon.png",
     "environment": "*",
     "entrypoints": {
